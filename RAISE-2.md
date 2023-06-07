@@ -1,6 +1,6 @@
 ## Responsible and valid use of free text notes in electronic health records to improve medical prediction research
 
-Welcome to the wiki of the RAISE-2 project, the second subproject of the [NWA RAISE project](https://www.nwo.nl/projecten/nwa141822008).
+Welcome to the wiki of the RAISE-2 project, the second subproject of the overarching [NWA RAISE project](https://www.nwo.nl/projecten/nwa141822008).
 
 ### The project
 
