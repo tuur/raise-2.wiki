@@ -15,7 +15,7 @@ The availability of electronic health records (EHR), containing valuable informa
 ### Contact
 Would you like to know more about this project? Please contact Artuur Leeuwenberg ([a.m.leeuwenberg-15@umcutrecht.nl](mailto:a.m.leeuwenberg-15@umcutrecht.nl)).
 
-**Project duration:** February 2023 - August 2025
+**Project duration:** February 2023 - August 2024
 
 **Project number:** NWA.1418.22.008
 
