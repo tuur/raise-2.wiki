@@ -10,7 +10,7 @@ The availability of electronic health records (EHR), containing valuable informa
 - Arrive at a set of preconditions and recommendations for responsible conduct, reporting, and interpretation of prediction research using variables automatically collected from free text.
 
 
-![RAISE-2](https://www.uu.nl/sites/default/files/styles/image_1600xn/public/Image%20ADS%20newletter.png?mt=1663580758&itok=bxJp_wmX)
+![RAISE-2](https://github.com/tuur/raise-2/blob/main/raise-2-overview.png?raw=true)
 
 ### Contact
 Would you like to know more about this project? Please contact Artuur Leeuwenberg ([a.m.leeuwenberg-15@umcutrecht.nl](mailto:a.m.leeuwenberg-15@umcutrecht.nl)).
