@@ -15,4 +15,8 @@ The availability of electronic health records (EHR), containing valuable informa
 ### Contact
 Would you like to know more about this project? Please contact Artuur Leeuwenberg ([a.m.leeuwenberg-15@umcutrecht.nl](mailto:a.m.leeuwenberg-15@umcutrecht.nl)).
 
+**Project duration:** February 2023 - August 2025
+
+**Project number:** NWA.1418.22.008
+
 **Research team:** Artuur Leeuwenberg (project leader, UMCU), Ewoud Schuit (UMCU), Hans Reitsma (UMCU), Madhumita Sushil (UCSF), Laura Boeschoten (UU), and Ayoub Bagheri (UU).
