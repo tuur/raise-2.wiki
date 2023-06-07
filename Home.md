@@ -13,6 +13,7 @@ The availability of electronic health records (EHR), containing valuable informa
 
 ![RAISE-2](https://www.uu.nl/sites/default/files/styles/image_1600xn/public/Image%20ADS%20newletter.png?mt=1663580758&itok=bxJp_wmX)
 
+### Contact
 Would you like to know more about this project? Please contact Artuur Leeuwenberg ([a.m.leeuwenberg-15@umcutrecht.nl](mailto:a.m.leeuwenberg-15@umcutrecht.nl)).
 
 **Research team:** Artuur Leeuwenberg (project leader, UMCU), Ewoud Schuit (UMCU), Hans Reitsma (UMCU), Madhumita Sushil (UCSF), Laura Boeschoten (UU), and Ayoub Bagheri (UU).
